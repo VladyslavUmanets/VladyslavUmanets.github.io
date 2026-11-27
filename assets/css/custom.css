@@ -220,3 +220,259 @@ button:active,
 #services-table tbody tr:hover {
   background-color: rgba(24, 210, 110, 0.16) !important;
 }
+
+/* Complementary 1: Animated gradient background in Services */
+body.services-page,
+body.services-page #services.section {
+  background: linear-gradient(-45deg, #050706, #0b2e1f, #091e2c, #132a1d) !important;
+  background-size: 350% 350% !important;
+  animation: lw10ServicesGradient 12s ease infinite;
+}
+
+/* Трохи прозорості для карток і рамок, щоб градієнт м'яко проглядався */
+body.services-page #services .service-item,
+body.services-page #services .border {
+  background-color: rgba(12, 16, 15, 0.78) !important;
+  backdrop-filter: blur(4px);
+}
+
+@keyframes lw10ServicesGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Complementary 2: Animated CSS shapes in About */
+body.about-page #about.section {
+  position: relative;
+  overflow: hidden;
+}
+
+.lw10-shape {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body.about-page #about.section > .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Фігура 1: Коло — плавання + масштабування */
+.lw10-shape-circle {
+  top: 40px;
+  right: 4%;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 2px solid rgba(32, 201, 151, 0.55);
+  background: rgba(25, 135, 84, 0.16);
+  animation: lw10CircleFloatScale 5s ease-in-out infinite;
+}
+
+/* Фігура 2: Трикутник — обертання */
+.lw10-shape-triangle {
+  bottom: 40px;
+  left: 3%;
+  width: 0;
+  height: 0;
+  border-left: 28px solid transparent;
+  border-right: 28px solid transparent;
+  border-bottom: 48px solid rgba(32, 201, 151, 0.35);
+  animation: lw10TriangleSpin 9s linear infinite;
+}
+
+@keyframes lw10CircleFloatScale {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-16px) scale(1.1);
+  }
+}
+
+@keyframes lw10TriangleSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* ===== Mandatory Task: Competency Progress Module ===== */
+.competency-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.competency-top-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.comp-card {
+  background: rgba(18, 24, 22, 0.92);
+  border: 1px solid rgba(25, 135, 84, 0.35);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.comp-label {
+  display: block;
+  font-size: 0.875rem;
+  color: #9ca3af;
+  margin-bottom: 6px;
+}
+
+.comp-value {
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+.comp-progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: #e5e7eb;
+  font-size: 0.95rem;
+}
+
+.comp-progress-track {
+  width: 100%;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.comp-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #198754, #20c997);
+  border-radius: 999px;
+}
+
+.comp-stats-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.comp-stat-item {
+  flex: 1 1 180px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #d1d5db;
+}
+
+.comp-stat-item strong {
+  color: #20c997;
+  font-size: 1.1rem;
+}
+
+.kanban-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.kanban-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: rgba(14, 19, 17, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.kanban-col-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kanban-col-head h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #ffffff;
+}
+
+.kanban-count {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: rgba(25, 135, 84, 0.2);
+  color: #20c997;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.skill-item-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.skill-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.skill-item-top h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.skill-xp {
+  white-space: nowrap;
+  color: #20c997;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.skill-status {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.status-planned {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fbbf24;
+}
+
+.status-in-progress {
+  background: rgba(59, 130, 246, 0.18);
+  color: #60a5fa;
+}
+
+.status-completed {
+  background: rgba(16, 185, 129, 0.2);
+  color: #34d399;
+}
