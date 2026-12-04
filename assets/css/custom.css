@@ -476,3 +476,99 @@ body.about-page #about.section > .container {
   background: rgba(16, 185, 129, 0.2);
   color: #34d399;
 }
+
+/* ==========================================================================
+   Laboratory Work 11 - Form Styles & Validation States
+   ========================================================================== */
+
+.lw11-form {
+  background-color: var(--custom-surface);
+  border: 1px solid var(--custom-border);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.lw11-label {
+  color: var(--custom-text);
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.lw11-input {
+  background-color: var(--custom-surface-alt);
+  color: var(--custom-text);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.lw11-input::placeholder {
+  color: rgba(182, 194, 207, 0.55);
+}
+
+.lw11-input:focus {
+  background-color: var(--custom-surface-alt);
+  color: var(--custom-text);
+  border-color: var(--custom-accent);
+  box-shadow: 0 0 0 0.2rem rgba(24, 210, 110, 0.2);
+}
+
+.lw11-input.is-invalid-field,
+.lw11-input.is-invalid-field:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 0.2rem rgba(239, 68, 68, 0.22);
+}
+
+.lw11-error {
+  display: none;
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: #f87171;
+}
+
+.lw11-error.active {
+  display: block;
+}
+
+button:disabled,
+[type="submit"]:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.lw11-clear-btn {
+  background-color: transparent;
+  color: var(--custom-text);
+  border: 2px solid rgba(255, 255, 255, 0.28);
+}
+
+.lw11-clear-btn:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: var(--custom-text);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.lw11-result-box {
+  background-color: var(--custom-surface);
+  border: 1px solid var(--custom-border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.lw11-output-list p {
+  margin-bottom: 6px;
+  color: var(--custom-text);
+}
+
+.lw11-average-line {
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--custom-accent-hover);
+}
