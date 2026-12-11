@@ -125,78 +125,33 @@
           </div>
         </div>
 
-        <!-- Skill Kanban Board (6 skills: 55 + 50 + 60 + 45 + 60 + 60 = 330 XP) -->
+        <!-- Skill Kanban Board (dynamically rendered via JS) -->
         <div class="kanban-grid">
           <!-- Planned -->
           <div class="kanban-col">
             <div class="kanban-col-head">
               <h3>Planned</h3>
-              <span class="kanban-count">2</span>
+              <span class="kanban-count" id="count-planned">0</span>
             </div>
-
-            <div class="skill-item-card">
-              <div class="skill-item-top">
-                <h4>Python &amp; AI Workflows</h4>
-                <span class="skill-xp">55 XP</span>
-              </div>
-              <span class="skill-status status-planned">Planned</span>
-            </div>
-
-            <div class="skill-item-card">
-              <div class="skill-item-top">
-                <h4>TypeScript Basics</h4>
-                <span class="skill-xp">50 XP</span>
-              </div>
-              <span class="skill-status status-planned">Planned</span>
-            </div>
+            <div class="kanban-cards" id="kanban-planned"></div>
           </div>
 
           <!-- In Progress -->
           <div class="kanban-col">
             <div class="kanban-col-head">
               <h3>In Progress</h3>
-              <span class="kanban-count">2</span>
+              <span class="kanban-count" id="count-in-progress">0</span>
             </div>
-
-            <div class="skill-item-card">
-              <div class="skill-item-top">
-                <h4>JavaScript DOM &amp; Scripts</h4>
-                <span class="skill-xp">60 XP</span>
-              </div>
-              <span class="skill-status status-in-progress">In Progress</span>
-            </div>
-
-            <div class="skill-item-card">
-              <div class="skill-item-top">
-                <h4>CSS Grid &amp; Animations</h4>
-                <span class="skill-xp">45 XP</span>
-              </div>
-              <span class="skill-status status-in-progress">In Progress</span>
-            </div>
+            <div class="kanban-cards" id="kanban-in-progress"></div>
           </div>
 
           <!-- Completed -->
           <div class="kanban-col">
             <div class="kanban-col-head">
               <h3>Completed</h3>
-              <span class="kanban-count">2</span>
+              <span class="kanban-count" id="count-completed">0</span>
             </div>
-
-            <div class="skill-item-card">
-              <div class="skill-item-top">
-                <h4>HTML5 &amp; Bootstrap</h4>
-                <span class="skill-xp">60 XP</span>
-              </div>
-              <span class="skill-status status-completed">Completed</span>
-            </div>
-
-            <div class="skill-item-card">
-              <div class="skill-item-top">
-                <h4>Git &amp; GitHub Pages</h4>
-                <span class="skill-xp">60 XP</span>
-              </div>
-              <span class="skill-status status-completed">Completed</span>
-            </div>
+            <div class="kanban-cards" id="kanban-completed"></div>
           </div>
         </div>
 
@@ -247,6 +202,8 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <!-- LW 12 Competency Progress Script -->
+  <script src="assets/js/progress.js"></script>
 
 </body>
 
